@@ -14,4 +14,4 @@ Function assembly pre hooking.
 LoadLibrary function break point.
 
 ![Alt text](images/Debugger_3.png)
-Dissaembly of showing jmp, note debugger sees a mismatch with pdb.
+Dissaembly showing jmp, note debugger sees a mismatch with pdb.
